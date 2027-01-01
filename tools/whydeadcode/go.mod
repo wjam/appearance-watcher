@@ -1,6 +1,6 @@
 module github.com/wjam/appearance-watcher/tools/whydeadcode
 
-go 1.27.4
+go 1.27.5
 
 tool github.com/aarzilli/whydeadcode
 
